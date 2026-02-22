@@ -65,6 +65,10 @@ ul, ol{
 /* #region Header */
 .header {
     border-bottom: 1px solid #e7e9fc;
+    box-shadow:
+  0px 1px 6px rgba(46, 47, 66, 0.08),
+  0px 1px 1px rgba(46, 47, 66, 0.16),
+  0px 2px 1px rgba(46, 47, 66, 0.08);
 }
 .header > .container{
     display: flex;
@@ -79,7 +83,9 @@ ul, ol{
     text-transform: uppercase;
     line-height: 1.16;
     letter-spacing: 0.54px;
-    margin-right: 76px;
+}
+.header-logo{
+    margin-right: 76px; 
 }
 .header-accent {
     color:#2E2F42;
@@ -116,7 +122,7 @@ ul, ol{
 }
 .nav-ref.active::after{
   position: absolute;
-  bottom: 0px;
+  bottom: -1px;
   content: "";
   display: block;
   width: 100%;
@@ -227,6 +233,7 @@ ul, ol{
    padding: 24px 100px;
    background-color: #F4F4FD;
    margin-bottom: 8px;
+   height: 112px;
 
    border: 1px solid #8E8F99;
    border-radius: 4px;
@@ -250,16 +257,20 @@ ul, ol{
     width: 264px;
     border-radius: 0 0 4px 4px;
 
-    box-shadow: 
-    0px 1px 6px #2E2F42,
-    0px 1px 1px 0px #2E2F42,
-    0px 2px 1px 0px #2E2F42;
+    box-shadow:
+  0px 1px 6px rgba(46, 47, 66, 0.08),
+  0px 1px 1px rgba(46, 47, 66, 0.16),
+  0px 2px 1px rgba(46, 47, 66, 0.08);
 }
 .team-img{
 
 }
+.member-content-wrapper{
+   /* margin: 8px 0 0; */
+   padding: 32px 16px 8px;
+}
 .team-div{
-  padding: 32px 16px 8px;
+    margin-bottom: 8px;
 }
 .team-name {
     font-size: 20px;
@@ -278,7 +289,6 @@ ul, ol{
     justify-content: center;
     gap: 24px;
     list-style: none;
-    margin: 8px 0 0;
     padding: 0;
 
     margin-bottom: 32px;
@@ -343,10 +353,10 @@ overflow: hidden;
     transform: translateY(0);
 }
 .portfolio-item:hover{
-    box-shadow: 
-    0px 1px 6px #2E2F42,
-    0px 1px 1px 0px #2E2F42,
-    0px 2px 1px 0px #2E2F42;
+    box-shadow:
+  0px 1px 6px rgba(46, 47, 66, 0.08),
+  0px 1px 1px rgba(46, 47, 66, 0.16),
+  0px 2px 1px rgba(46, 47, 66, 0.08);
 }
 .overlay-text{
   letter-spacing: 0.02em;
